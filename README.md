@@ -1,4 +1,4 @@
-# SQL E-commerce Analysis
+# SQL_E-commerce Analysis
 
 This project utilizes Google BigQuery to analyze an e-commerce dataset and generate actionable business insights.
 
